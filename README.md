@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there 👋 I'm Adrian Anglin
+# Hi 👋 I'm Adrian Anglin
 
 🔒 **DFIR Practitioner & Blue Team Enthusiast** 🛡️  
 Creator of the **RootGuard** ecosystem — open-source tools and playbooks for real-world incident response and digital forensics.
